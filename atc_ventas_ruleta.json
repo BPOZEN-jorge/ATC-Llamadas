@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 106,
+            "fecha_hora": "2026-11-30 05:38:28",
+            "telefono": "636275927",
+            "agente_atc": "Joyke Machacon Suarez",
+            "agente_ventas_real": "Angie Valeria Quirama Hernández",
+            "agente_ventas_alias": "Valeria Hernandez",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Valeria Hernandez (Victor)",
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Maria Sanchez (Paula)",
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)",
+                "Andrea Valverde (Paula)"
+            ]
+        },
+        {
             "id": 105,
             "fecha_hora": "2026-11-30 05:24:25",
             "telefono": "+34686621841",
@@ -2138,7 +2156,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
