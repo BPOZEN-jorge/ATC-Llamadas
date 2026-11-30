@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 109,
+            "fecha_hora": "2026-11-30 11:01:51",
+            "telefono": "+34666329691",
+            "agente_atc": "María José Hernández Aldana",
+            "agente_ventas_real": "Evelin Acevedo Cortés",
+            "agente_ventas_alias": "Gabriela",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Gustavo (Victor)",
+                "Juan Esteban (Jose)",
+                "Marcos Garcia (Paula)"
+            ]
+        },
+        {
             "id": 108,
             "fecha_hora": "2026-11-30 10:11:11",
             "telefono": "34666329691",
@@ -2192,7 +2210,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
