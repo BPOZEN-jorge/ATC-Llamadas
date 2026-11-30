@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 108,
+            "fecha_hora": "2026-11-30 10:11:11",
+            "telefono": "34666329691",
+            "agente_atc": "Evelin Rios Zuleta",
+            "agente_ventas_real": "Ana Maria Sanchez Gamboa",
+            "agente_ventas_alias": "Maria Sanchez",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Maria Sanchez (Paula)",
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Gustavo (Victor)",
+                "Juan Esteban (Jose)"
+            ]
+        },
+        {
             "id": 107,
             "fecha_hora": "2026-11-30 07:06:25",
             "telefono": "+34667260790",
@@ -2174,7 +2192,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
