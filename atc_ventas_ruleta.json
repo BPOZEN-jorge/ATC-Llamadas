@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 110,
+            "fecha_hora": "2026-11-30 12:05:57",
+            "telefono": "616482885",
+            "agente_atc": "MIGUEL ANGEL ZUÑIGA MOSQUERA",
+            "agente_ventas_real": "Cristian David Acosta Montoya",
+            "agente_ventas_alias": "Manuel Vasquez",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Manuel Vasquez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Gustavo (Victor)",
+                "Juan Esteban (Jose)",
+                "Marcos Garcia (Paula)",
+                "Karen (Victor)"
+            ]
+        },
+        {
             "id": 109,
             "fecha_hora": "2026-11-30 11:01:51",
             "telefono": "+34666329691",
@@ -2210,7 +2228,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
