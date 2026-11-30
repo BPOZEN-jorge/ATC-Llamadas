@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 105,
+            "fecha_hora": "2026-11-30 05:24:25",
+            "telefono": "+34686621841",
+            "agente_atc": "Glendys Sayago Sayago",
+            "agente_ventas_real": "Alisson Correa Gaviria",
+            "agente_ventas_alias": "Alisson",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Alisson (Paula)",
+                "Valeria Hernandez (Victor)",
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Maria Sanchez (Paula)",
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)"
+            ]
+        },
+        {
             "id": 104,
             "fecha_hora": "2026-11-30 04:36:47",
             "telefono": "+34616778251",
@@ -2120,7 +2138,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
