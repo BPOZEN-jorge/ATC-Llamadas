@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 113,
+            "fecha_hora": "2026-12-02 04:05:18",
+            "telefono": "+34653354512",
+            "agente_atc": "Glendys Sayago Sayago",
+            "agente_ventas_real": "Angie Vanessa García",
+            "agente_ventas_alias": "Maria Antonia García",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Maria Antonia García (Jose)",
+                "Alisson (Paula)",
+                "Valeria Hernandez (Victor)",
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Maria Sanchez (Paula)",
+                "Gabriela (Victor)"
+            ]
+        },
+        {
             "id": 112,
             "fecha_hora": "2026-12-01 07:57:06",
             "telefono": "699601781",
@@ -2264,7 +2282,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
