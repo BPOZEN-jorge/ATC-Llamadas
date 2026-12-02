@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 118,
+            "fecha_hora": "2026-12-02 09:47:43",
+            "telefono": "617033311",
+            "agente_atc": "Mateo Restrepo",
+            "agente_ventas_real": "Evelin Acevedo Cortés",
+            "agente_ventas_alias": "Gabriela",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Gustavo (Victor)",
+                "Juan Esteban (Jose)",
+                "Marcos Garcia (Paula)"
+            ]
+        },
+        {
             "id": 117,
             "fecha_hora": "2026-12-02 08:53:48",
             "telefono": "645707064",
@@ -2354,7 +2372,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
