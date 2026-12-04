@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 122,
+            "fecha_hora": "2026-12-04 05:29:47",
+            "telefono": "+34695186553",
+            "agente_atc": "Yurley Palacios Córdoba",
+            "agente_ventas_real": "Angie Vanessa García",
+            "agente_ventas_alias": "Maria Antonia García",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Maria Antonia García (Jose)",
+                "Alisson (Paula)",
+                "Valeria Hernandez (Victor)",
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Maria Sanchez (Paula)",
+                "Gabriela (Victor)"
+            ]
+        },
+        {
             "id": 121,
             "fecha_hora": "2026-12-03 11:15:17",
             "telefono": "678107453",
@@ -2426,7 +2444,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
