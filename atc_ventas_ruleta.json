@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 123,
+            "fecha_hora": "2026-12-04 05:47:10",
+            "telefono": "+34687686530",
+            "agente_atc": "Yurley Palacios Córdoba",
+            "agente_ventas_real": "Alisson Correa Gaviria",
+            "agente_ventas_alias": "Alisson",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Alisson (Paula)",
+                "Valeria Hernandez (Victor)",
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Maria Sanchez (Paula)",
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)"
+            ]
+        },
+        {
             "id": 122,
             "fecha_hora": "2026-12-04 05:29:47",
             "telefono": "+34695186553",
@@ -2444,7 +2462,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
