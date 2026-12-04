@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 124,
+            "fecha_hora": "2026-12-04 05:47:12",
+            "telefono": "+34687686530",
+            "agente_atc": "Yurley Palacios Córdoba",
+            "agente_ventas_real": "Angie Valeria Quirama Hernández",
+            "agente_ventas_alias": "Valeria Hernandez",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Valeria Hernandez (Victor)",
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Maria Sanchez (Paula)",
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)",
+                "Andrea Valverde (Paula)"
+            ]
+        },
+        {
             "id": 123,
             "fecha_hora": "2026-12-04 05:47:10",
             "telefono": "+34687686530",
@@ -2462,7 +2480,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
