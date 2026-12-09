@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 130,
+            "fecha_hora": "2026-12-09 07:33:04",
+            "telefono": "688491287",
+            "agente_atc": "Janis Henao Vasco",
+            "agente_ventas_real": "Carlos Alberto Herrera Cardeño",
+            "agente_ventas_alias": "Carlos Herrera / Alberto Fernandez",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Maria Sanchez (Paula)",
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Gustavo (Victor)"
+            ]
+        },
+        {
             "id": 129,
             "fecha_hora": "2026-12-09 07:09:41",
             "telefono": "+34663160455",
@@ -2570,7 +2588,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
