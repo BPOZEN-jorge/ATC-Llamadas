@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 132,
+            "fecha_hora": "2026-12-09 09:26:10",
+            "telefono": "622160990",
+            "agente_atc": "Manuela Ortiz",
+            "agente_ventas_real": "Evelin Acevedo Cortés",
+            "agente_ventas_alias": "Gabriela",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Gustavo (Victor)",
+                "Juan Esteban (Jose)",
+                "Marcos Garcia (Paula)"
+            ]
+        },
+        {
             "id": 131,
             "fecha_hora": "2026-12-09 07:44:53",
             "telefono": "606358138",
@@ -2606,7 +2624,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
