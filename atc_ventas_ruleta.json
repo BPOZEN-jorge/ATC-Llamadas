@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 133,
+            "fecha_hora": "2026-12-09 10:01:41",
+            "telefono": "+34633034528",
+            "agente_atc": "Isadora Alvarez",
+            "agente_ventas_real": "Cristian David Acosta Montoya",
+            "agente_ventas_alias": "Manuel Vasquez",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Manuel Vasquez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Gustavo (Victor)",
+                "Juan Esteban (Jose)",
+                "Marcos Garcia (Paula)",
+                "Karen (Victor)"
+            ]
+        },
+        {
             "id": 132,
             "fecha_hora": "2026-12-09 09:26:10",
             "telefono": "622160990",
@@ -2624,7 +2642,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
