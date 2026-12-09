@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 134,
+            "fecha_hora": "2026-12-09 11:42:31",
+            "telefono": "629176962",
+            "agente_atc": "Manuela Ortiz",
+            "agente_ventas_real": "Andrea Mileidy londoño Bedoya",
+            "agente_ventas_alias": "Andrea Valverde",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Andrea Valverde (Paula)",
+                "Gustavo (Victor)",
+                "Juan Esteban (Jose)",
+                "Marcos Garcia (Paula)",
+                "Karen (Victor)",
+                "Julián Osorio (Jose)"
+            ]
+        },
+        {
             "id": 133,
             "fecha_hora": "2026-12-09 10:01:41",
             "telefono": "+34633034528",
@@ -2642,7 +2660,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
