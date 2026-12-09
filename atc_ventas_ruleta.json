@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 131,
+            "fecha_hora": "2026-12-09 07:44:53",
+            "telefono": "606358138",
+            "agente_atc": "Mariana Marulanda Mesa",
+            "agente_ventas_real": "Ana Maria Sanchez Gamboa",
+            "agente_ventas_alias": "Maria Sanchez",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Maria Sanchez (Paula)",
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Gustavo (Victor)",
+                "Juan Esteban (Jose)"
+            ]
+        },
+        {
             "id": 130,
             "fecha_hora": "2026-12-09 07:33:04",
             "telefono": "688491287",
@@ -2588,7 +2606,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
