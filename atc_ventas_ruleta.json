@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 127,
+            "fecha_hora": "2026-12-09 04:27:02",
+            "telefono": "636275927",
+            "agente_atc": "Mariana Marulanda Mesa",
+            "agente_ventas_real": "Angie Vanessa García",
+            "agente_ventas_alias": "Maria Antonia García",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Maria Antonia García (Jose)",
+                "Alisson (Paula)",
+                "Valeria Hernandez (Victor)",
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Maria Sanchez (Paula)",
+                "Gabriela (Victor)"
+            ]
+        },
+        {
             "id": 126,
             "fecha_hora": "2026-12-07 14:37:18",
             "telefono": "653730843",
@@ -2516,7 +2534,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
