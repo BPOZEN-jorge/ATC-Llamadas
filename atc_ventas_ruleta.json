@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 135,
+            "fecha_hora": "2026-12-09 12:20:30",
+            "telefono": "34676083837",
+            "agente_atc": "Angie Garcia",
+            "agente_ventas_real": "Gustavo Adolfo Barrientos Serna",
+            "agente_ventas_alias": "Gustavo",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Gustavo (Victor)",
+                "Juan Esteban (Jose)",
+                "Marcos Garcia (Paula)",
+                "Karen (Victor)",
+                "Julián Osorio (Jose)",
+                "Marcela (Paula)"
+            ]
+        },
+        {
             "id": 134,
             "fecha_hora": "2026-12-09 11:42:31",
             "telefono": "629176962",
@@ -2660,7 +2678,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
