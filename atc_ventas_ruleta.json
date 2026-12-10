@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 138,
+            "fecha_hora": "2026-12-10 11:40:40",
+            "telefono": "+34984279277",
+            "agente_atc": "Angie Garcia",
+            "agente_ventas_real": "Angie Valeria Quirama Hernández",
+            "agente_ventas_alias": "Valeria Hernandez",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Valeria Hernandez (Victor)",
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Maria Sanchez (Paula)",
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)",
+                "Andrea Valverde (Paula)"
+            ]
+        },
+        {
             "id": 137,
             "fecha_hora": "2026-12-10 07:56:25",
             "telefono": "+34654340522",
@@ -2714,7 +2732,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
