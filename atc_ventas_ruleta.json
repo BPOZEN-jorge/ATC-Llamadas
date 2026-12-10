@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 137,
+            "fecha_hora": "2026-12-10 07:56:25",
+            "telefono": "+34654340522",
+            "agente_atc": "Valentina Cortes",
+            "agente_ventas_real": "Alisson Correa Gaviria",
+            "agente_ventas_alias": "Alisson",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Alisson (Paula)",
+                "Valeria Hernandez (Victor)",
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Maria Sanchez (Paula)",
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)"
+            ]
+        },
+        {
             "id": 136,
             "fecha_hora": "2026-12-10 06:34:07",
             "telefono": "+34648059971",
@@ -2696,7 +2714,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
