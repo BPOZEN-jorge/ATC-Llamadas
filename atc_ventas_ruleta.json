@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 144,
+            "fecha_hora": "2026-12-11 10:49:00",
+            "telefono": "678011455",
+            "agente_atc": "Joyke Machacon Suarez",
+            "agente_ventas_real": "Evelin Acevedo Cortés",
+            "agente_ventas_alias": "Gabriela",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Gabriela (Victor)",
+                "Manuel Vasquez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Gustavo (Victor)",
+                "Juan Esteban (Jose)",
+                "Marcos Garcia (Paula)"
+            ]
+        },
+        {
             "id": 143,
             "fecha_hora": "2026-12-11 08:27:17",
             "telefono": "+34617427569",
@@ -2822,7 +2840,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
