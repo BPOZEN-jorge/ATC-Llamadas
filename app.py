@@ -499,13 +499,42 @@ def estadisticas_hoy(data: dict) -> dict:
     return stats
 
 
+def orden_cierre_anterior(historial: list, hoy: str, equipo: list) -> dict:
+    """
+    Posición de cada asesor en el orden con que CERRÓ el día anterior (idéntica en IVR y ATC).
+    Se reconstruye día por día desde el historial de ATC, con la misma regla del turnero:
+    menos asignaciones del día -> a quien hace más tiempo no le tocó ese día -> orden del cierre previo -> nombre.
+    No guarda nada: solo lee el historial.
+    """
+    por_dia = {}
+    for h in historial:
+        fecha, nombre, tipo = str(h.get("fecha_hora", "")), h.get("agente_ventas_real"), h.get("tipo")
+        if nombre and fecha[:10] < hoy:
+            por_dia.setdefault(fecha[:10], []).append((fecha, nombre, tipo))
+    posicion = {}
+    for dia in sorted(por_dia):
+        asignaciones, ultimo = {}, {}
+        for fecha, nombre, tipo in por_dia[dia]:
+            if tipo in ("Transferido (turno)", "Siguiente en Ruleta"):
+                asignaciones[nombre] = asignaciones.get(nombre, 0) + 1
+            if tipo in ("Transferido (turno)", "Siguiente en Ruleta", "No disponible (saltado)"):
+                ultimo[nombre] = max(ultimo.get(nombre, ""), fecha)
+        nombres = set(equipo) | set(posicion) | set(asignaciones) | set(ultimo)
+        fuera = len(posicion)
+        orden = sorted(nombres, key=lambda n: (asignaciones.get(n, 0), ultimo.get(n, ""), posicion.get(n, fuera), n))
+        posicion = {n: i for i, n in enumerate(orden)}
+    return posicion
+
+
 def orden_turnero(turnos: list, cambios_ivr: list, datos_atc: dict, hoy: str) -> list:
     """
     ORDEN ÚNICO DEL TURNERO: esta función es idéntica en las apps IVR y ATC, así las dos muestran la misma fila.
     Solo asesores ACTIVOS en IVR.
     1) Coordinador en rotación COORDINADORES desde el coordinador en turno de ATC (si no tiene activos, se salta).
-    2) Dentro del coordinador: menos asignaciones hoy -> a quien hace más tiempo no le toca ->
-       orden de activación en IVR ("activo desde": quien se activó antes va primero) -> nombre.
+    2) Dentro del coordinador: menos asignaciones hoy -> a quien hace más tiempo no le toca hoy ->
+       orden en que cerró el día anterior -> orden de activación en IVR ("activo desde") -> nombre.
+    El orden NO se reinicia cada día: el coordinador en turno y el orden de los asesores arrancan donde
+    quedaron al cierre del día anterior.
     Devuelve [{"real", "alias", "coordinador"}] en orden; el primero es el turno disponible.
     """
     activo_desde = {}
@@ -523,17 +552,19 @@ def orden_turnero(turnos: list, cambios_ivr: list, datos_atc: dict, hoy: str) ->
             asignaciones[nombre] = asignaciones.get(nombre, 0) + 1
         if tipo in ("Transferido (turno)", "Siguiente en Ruleta", "No disponible (saltado)"):
             ultimo[nombre] = max(ultimo.get(nombre, ""), fecha)
+    cierre_anterior = orden_cierre_anterior(datos_atc.get("historial", []), hoy, [t["real"] for t in turnos])
+    fuera = len(cierre_anterior)
 
     por_coord = {}
     for c in COORDINADORES:
         candidatos = [t for t in turnos if t.get("activo", True) and COORDINADOR_POR_AGENTE.get(t["real"]) == c]
         candidatos.sort(key=lambda t: (asignaciones.get(t["real"], 0), ultimo.get(t["real"], ""),
-                                       activo_desde.get(t["real"], "~"), t["real"]))
+                                       cierre_anterior.get(t["real"], fuera), activo_desde.get(t["real"], "~"),
+                                       t["real"]))
         por_coord[c] = candidatos
 
-    # Si ATC aún no hizo su reset de hoy, la rotación del día empieza igual por el primer coordinador
-    puntero = int(datos_atc.get("puntero_coordinador", 0)) if datos_atc.get("ultimo_reset_diario", "") >= hoy else 0
-    puntero %= len(COORDINADORES)
+    # La rotación de coordinadores sigue donde quedó (no vuelve al primero cada día)
+    puntero = int(datos_atc.get("puntero_coordinador", 0)) % len(COORDINADORES)
     usados = {c: 0 for c in COORDINADORES}
     resultado = []
     while True:
@@ -697,8 +728,9 @@ def horas_activacion_hoy(cambios: list) -> dict:
 # ==========================================
 def aplicar_reset_diario_si_corresponde():
     """
-    En la PRIMERA carga de la app después de las 00:00 (hora Colombia) la rotación empieza otra vez por el
-    primer coordinador. Los estados activo/inactivo los reinicia el turnero IVR.
+    En la PRIMERA carga de la app después de las 00:00 (hora Colombia) se limpian los "no disponibles" de la
+    ronda. La rotación NO se reinicia: sigue en el coordinador y el orden en que quedó el día anterior.
+    Los estados activo/inactivo los maneja el turnero IVR.
     """
     hoy = hoy_colombia()
     if st.session_state.get("reset_diario_verificado") == hoy:
@@ -708,10 +740,9 @@ def aplicar_reset_diario_si_corresponde():
         data = obtener_turnero_fresco()
         if data.get("ultimo_reset_diario", "") >= hoy:
             return None
-        data["puntero_coordinador"] = 0
         data["no_disponibles_ronda"] = {}
         data["ultimo_reset_diario"] = hoy
-        return guardar_turnero(data, f"Auto: Reset diario 00:00 - rotación desde {COORDINADORES[0]} ({hoy})")
+        return guardar_turnero(data, f"Auto: Reset diario 00:00 - la rotación sigue donde quedó ({hoy})")
 
     resultado = ejecutar_con_reintentos(operacion)
     if resultado is True or resultado is None:  # None = ya estaba hecho hoy
