@@ -616,6 +616,28 @@ def atc_por_pin(pin: str) -> str | None:
     return encontrado
 
 
+def _clave_telefono(telefono) -> str:
+    """Solo los dígitos del teléfono (sin +, espacios ni guiones; 00 inicial = prefijo internacional)."""
+    digitos = "".join(ch for ch in str(telefono or "") if ch.isdigit())
+    return digitos[2:] if digitos.startswith("00") else digitos
+
+
+def _mismo_telefono(a, b) -> bool:
+    """Mismo número aunque se escriba distinto (con o sin +, espacios, o sin el indicativo del país)."""
+    ca, cb = _clave_telefono(a), _clave_telefono(b)
+    if not ca or not cb:
+        return False
+    corto, largo = sorted((ca, cb), key=len)
+    return ca == cb or (len(corto) >= 9 and largo.endswith(corto))
+
+
+def asignacion_previa(historial: list, telefono: str) -> dict | None:
+    """Última asignación vigente de ese cliente (no cuenta las eliminadas ni los 'no disponible')."""
+    return next((h for h in historial if _mismo_telefono(h.get("telefono"), telefono)
+                 and h.get("tipo") not in (TIPO_NO_DISPONIBLE, TIPO_ELIMINADA)
+                 and h.get("agente_ventas_real")), None)
+
+
 def asignar_cliente(pin: str, telefono: str, real_visto: str | None = None) -> tuple[str, str]:
     """
     Asigna el número del cliente al TURNO DISPONIBLE con el PIN del ATC (el asesor lo ve en IVR).
@@ -634,6 +656,11 @@ def asignar_cliente(pin: str, telefono: str, real_visto: str | None = None) -> t
         data = obtener_turnero_fresco()
         if data.get("_estados_error"):
             return "error", "⚠️ No se pudo leer el estado de los asesores en IVR. Intenta de nuevo en unos segundos."
+        previo = asignacion_previa(data["historial"], telefono_clean)
+        if previo:  # se valida al guardar: aunque otro ATC lo haya asignado hace segundos
+            return "error", (f"⛔ El cliente `{telefono_clean}` ya fue asignado a **{previo['agente_ventas_alias']}** "
+                             f"el `{previo['fecha_hora']}`. No se puede asignar a otro asesor: usa "
+                             f"**Reasignar a {previo['agente_ventas_alias']}**.")
         siguientes = calcular_siguientes(data)
         if not siguientes:
             return "error", "⚠️ No hay asesores activos disponibles en este momento."
@@ -666,9 +693,7 @@ def buscar_transferencia_previa(telefono: str) -> dict | None:
     telefono_clean = telefono.strip()
     if not telefono_clean:
         return None
-    historial = obtener_turnero_para_mostrar()["historial"]
-    return next((h for h in historial if h.get("telefono") == telefono_clean
-                 and h.get("tipo") not in (TIPO_NO_DISPONIBLE, TIPO_ELIMINADA)), None)
+    return asignacion_previa(obtener_turnero_para_mostrar()["historial"], telefono_clean)
 
 
 def reasignar_al_mismo(pin: str, telefono: str) -> tuple[str, str]:
@@ -680,8 +705,7 @@ def reasignar_al_mismo(pin: str, telefono: str) -> tuple[str, str]:
 
     def operacion():
         data = obtener_turnero_fresco()
-        previo = next((h for h in data["historial"] if h.get("telefono") == telefono_clean
-                       and h.get("tipo") not in (TIPO_NO_DISPONIBLE, TIPO_ELIMINADA)), None)
+        previo = asignacion_previa(data["historial"], telefono_clean)
         if not previo:
             return "error", "❌ No se encontró registro previo para reasignar a este cliente."
         _registro_historial(
@@ -889,13 +913,12 @@ if opcion_vista == "🎧 Asignar a Ventas":
                 st.warning(
                     f"⚠️ **¡Cliente recurrente!** El número `{telefono_input.strip()}` ya fue asignado a "
                     f"**{registro_previo['agente_ventas_alias']}** ({registro_previo['agente_ventas_real']}) "
-                    f"el `{registro_previo['fecha_hora']}`."
+                    f"el `{registro_previo['fecha_hora']}`. Solo se puede enviar a ese mismo asesor."
                 )
                 if st.button(f"🔄 Reasignar a {registro_previo['agente_ventas_alias']} (no usa el turno)",
-                             use_container_width=True):
+                             type="primary", use_container_width=True):
                     _resultado_atc(*reasignar_al_mismo(pin_input, telefono_input))
-
-            if st.button("✅ Registrar asignación al turno disponible", type="primary", use_container_width=True):
+            elif st.button("✅ Registrar asignación al turno disponible", type="primary", use_container_width=True):
                 _resultado_atc(*asignar_cliente(pin_input, telefono_input, turno_visto))
 
 # ------------------------------------------
