@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 150,
+            "fecha_hora": "2026-12-14 11:02:30",
+            "telefono": "690321036",
+            "agente_atc": "Janis Henao Vasco",
+            "agente_ventas_real": "Yesica Paola Lopez Arango",
+            "agente_ventas_alias": "Yesica López",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Yesica López (Victor)",
+                "Kelly Salas (Jose)",
+                "Omar (Paula)",
+                "Marilyn Carrero (Victor)",
+                "Oscar (Jose)",
+                "Tomas (Paula)"
+            ]
+        },
+        {
             "id": 149,
             "fecha_hora": "2026-12-14 09:10:24",
             "telefono": "34654604312",
@@ -2930,7 +2948,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
