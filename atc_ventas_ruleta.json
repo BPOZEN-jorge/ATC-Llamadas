@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 146,
+            "fecha_hora": "2026-12-14 04:45:04",
+            "telefono": "+34677126825",
+            "agente_atc": "Glendys Sayago Sayago",
+            "agente_ventas_real": "Juan Sebastian Serna Sepulveda",
+            "agente_ventas_alias": "Juan Sebastian",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Juan Sebastian (Paula)",
+                "Paola Romero (Victor)",
+                "Julián Osorio (Jose)",
+                "Luis Lozano (Paula)",
+                "Yesica López (Victor)",
+                "Kelly Salas (Jose)"
+            ]
+        },
+        {
             "id": 145,
             "fecha_hora": "2026-12-14 04:40:27",
             "telefono": "658408439",
@@ -2858,7 +2876,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
