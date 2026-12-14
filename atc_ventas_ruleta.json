@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 151,
+            "fecha_hora": "2026-12-14 14:00:35",
+            "telefono": "669596689",
+            "agente_atc": "Manuela Ortiz",
+            "agente_ventas_real": "Kelly Jhoana Salas Ibarguen",
+            "agente_ventas_alias": "Kelly Salas",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Kelly Salas (Jose)",
+                "Omar (Paula)",
+                "Marilyn Carrero (Victor)",
+                "Oscar (Jose)",
+                "Tomas (Paula)",
+                "Leo Miranda (Victor)"
+            ]
+        },
+        {
             "id": 150,
             "fecha_hora": "2026-12-14 11:02:30",
             "telefono": "690321036",
@@ -2948,7 +2966,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
