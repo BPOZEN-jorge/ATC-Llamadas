@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 145,
+            "fecha_hora": "2026-12-14 04:40:27",
+            "telefono": "658408439",
+            "agente_atc": "Valentina Cortes",
+            "agente_ventas_real": "Juan Esteban Acevedo Garces",
+            "agente_ventas_alias": "Juan Esteban",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Juan Esteban (Jose)",
+                "Juan Sebastian (Paula)",
+                "Paola Romero (Victor)",
+                "Julián Osorio (Jose)",
+                "Luis Lozano (Paula)",
+                "Yesica López (Victor)"
+            ]
+        },
+        {
             "id": 144,
             "fecha_hora": "2026-12-11 10:49:00",
             "telefono": "678011455",
@@ -2840,7 +2858,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
