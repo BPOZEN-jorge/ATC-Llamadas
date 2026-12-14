@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 149,
+            "fecha_hora": "2026-12-14 09:10:24",
+            "telefono": "34654604312",
+            "agente_atc": "Yurley Palacios Córdoba",
+            "agente_ventas_real": "Luis Alberto Lozano Ibarra",
+            "agente_ventas_alias": "Luis Lozano",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Luis Lozano (Paula)",
+                "Yesica López (Victor)",
+                "Kelly Salas (Jose)",
+                "Omar (Paula)",
+                "Marilyn Carrero (Victor)",
+                "Oscar (Jose)"
+            ]
+        },
+        {
             "id": 148,
             "fecha_hora": "2026-12-14 07:58:30",
             "telefono": "690992145",
@@ -2912,7 +2930,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
