@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 153,
+            "fecha_hora": "2026-12-15 09:36:34",
+            "telefono": "+34640866599",
+            "agente_atc": "Angie Garcia",
+            "agente_ventas_real": "Yesly Marilyn Carrero Rivera",
+            "agente_ventas_alias": "Marilyn Carrero",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Marilyn Carrero (Victor)",
+                "Oscar (Jose)",
+                "Tomas (Paula)",
+                "Leo Miranda (Victor)",
+                "Stefany Vanegas (Jose)",
+                "Maria Rodriguez (Paula)"
+            ]
+        },
+        {
             "id": 152,
             "fecha_hora": "2026-12-15 06:58:49",
             "telefono": "631836298",
@@ -2984,7 +3002,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
