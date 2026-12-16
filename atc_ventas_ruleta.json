@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 156,
+            "fecha_hora": "2026-12-16 07:49:27",
+            "telefono": "+34614346025",
+            "agente_atc": "Angie Garcia",
+            "agente_ventas_real": "Yeismer Miranda Ramirez",
+            "agente_ventas_alias": "Leo Miranda",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Leo Miranda (Victor)",
+                "Stefany Vanegas (Jose)",
+                "Maria Rodriguez (Paula)",
+                "Karolina (Victor)",
+                "Manuela Villegas (Jose)",
+                "Linda Pérez / Elena Pérez (Paula)"
+            ]
+        },
+        {
             "id": 155,
             "fecha_hora": "2026-12-16 04:14:43",
             "telefono": "+34648060158",
@@ -3038,7 +3056,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
