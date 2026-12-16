@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 157,
+            "fecha_hora": "2026-12-16 13:59:44",
+            "telefono": "+34923404582",
+            "agente_atc": "Angie Garcia",
+            "agente_ventas_real": "Stefany Vanegas Arbelaez",
+            "agente_ventas_alias": "Stefany Vanegas",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Stefany Vanegas (Jose)",
+                "Maria Rodriguez (Paula)",
+                "Karolina (Victor)",
+                "Manuela Villegas (Jose)",
+                "Linda Pérez / Elena Pérez (Paula)",
+                "Viviana Gómez (Victor)"
+            ]
+        },
+        {
             "id": 156,
             "fecha_hora": "2026-12-16 07:49:27",
             "telefono": "+34614346025",
@@ -3056,7 +3074,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
