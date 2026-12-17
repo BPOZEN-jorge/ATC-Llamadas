@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 158,
+            "fecha_hora": "2026-12-17 10:57:27",
+            "telefono": "34649747947",
+            "agente_atc": "Angie Garcia",
+            "agente_ventas_real": "Yarlen Biviana Son Cedeño",
+            "agente_ventas_alias": "Maria Rodriguez",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Maria Rodriguez (Paula)",
+                "Karolina (Victor)",
+                "Manuela Villegas (Jose)",
+                "Linda Pérez / Elena Pérez (Paula)",
+                "Viviana Gómez (Victor)",
+                "Sara Gómez (Jose)"
+            ]
+        },
+        {
             "id": 157,
             "fecha_hora": "2026-12-16 13:59:44",
             "telefono": "+34923404582",
@@ -3074,7 +3092,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
