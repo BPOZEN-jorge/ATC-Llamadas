@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 162,
+            "fecha_hora": "2026-12-18 11:02:17",
+            "telefono": "619594798",
+            "agente_atc": "Janis Henao Vasco",
+            "agente_ventas_real": "Viviana Pacheco Córdoba",
+            "agente_ventas_alias": "Viviana Gómez",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Viviana Gómez (Victor)",
+                "Sara Gómez (Jose)",
+                "Johana Sanchez (Paula)",
+                "Karen (Victor)",
+                "Cecilia López (Jose)",
+                "Marcela (Paula)"
+            ]
+        },
+        {
             "id": 161,
             "fecha_hora": "2026-12-18 07:50:12",
             "telefono": "+34643781829",
@@ -3146,7 +3164,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
