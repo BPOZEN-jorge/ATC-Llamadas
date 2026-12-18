@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 163,
+            "fecha_hora": "2026-12-18 12:49:12",
+            "telefono": "699598336",
+            "agente_atc": "Janis Henao Vasco",
+            "agente_ventas_real": "Sara Gómez Bayona",
+            "agente_ventas_alias": "Sara Gómez",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Sara Gómez (Jose)",
+                "Johana Sanchez (Paula)",
+                "Karen (Victor)",
+                "Cecilia López (Jose)",
+                "Marcela (Paula)",
+                "Gustavo (Victor)"
+            ]
+        },
+        {
             "id": 162,
             "fecha_hora": "2026-12-18 11:02:17",
             "telefono": "619594798",
@@ -3164,7 +3182,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
