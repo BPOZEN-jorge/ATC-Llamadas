@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 164,
+            "fecha_hora": "2026-12-18 13:57:48",
+            "telefono": "+34611276171",
+            "agente_atc": "Angie Garcia",
+            "agente_ventas_real": "Johana Osorio Bedoya",
+            "agente_ventas_alias": "Johana Sanchez",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Johana Sanchez (Paula)",
+                "Karen (Victor)",
+                "Cecilia López (Jose)",
+                "Marcela (Paula)",
+                "Gustavo (Victor)",
+                "Antonio de la villa (Jose)"
+            ]
+        },
+        {
             "id": 163,
             "fecha_hora": "2026-12-18 12:49:12",
             "telefono": "699598336",
@@ -3182,7 +3200,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
