@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 167,
+            "fecha_hora": "2026-12-21 11:24:36",
+            "telefono": "685883471",
+            "agente_atc": "Janis Henao Vasco",
+            "agente_ventas_real": "Claudia Marcela Manco Vargas",
+            "agente_ventas_alias": "Marcela",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Marcela (Paula)",
+                "Gustavo (Victor)",
+                "Antonio de la villa (Jose)",
+                "Paula (Paula)",
+                "Valeria Hernandez (Victor)",
+                "Manuel Vasquez (Jose)"
+            ]
+        },
+        {
             "id": 166,
             "fecha_hora": "2026-12-21 10:53:55",
             "telefono": "+34670026325",
@@ -3236,7 +3254,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
