@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 169,
+            "fecha_hora": "2026-12-21 13:38:21",
+            "telefono": "642521493",
+            "agente_atc": "Manuela Ortiz",
+            "agente_ventas_real": "Mateo Cano Hincapié",
+            "agente_ventas_alias": "Antonio de la villa",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Antonio de la villa (Jose)",
+                "Paula (Paula)",
+                "Valeria Hernandez (Victor)",
+                "Manuel Vasquez (Jose)",
+                "Marcos Garcia (Paula)",
+                "Gabriela (Victor)"
+            ]
+        },
+        {
             "id": 168,
             "fecha_hora": "2026-12-21 11:33:31",
             "telefono": "+34687231336",
@@ -3272,7 +3290,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
