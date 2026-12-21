@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 165,
+            "fecha_hora": "2026-12-21 06:44:52",
+            "telefono": "649937929",
+            "agente_atc": "Mateo Restrepo",
+            "agente_ventas_real": "Karen Herrera Gonzalez",
+            "agente_ventas_alias": "Karen",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Karen (Victor)",
+                "Cecilia López (Jose)",
+                "Marcela (Paula)",
+                "Gustavo (Victor)",
+                "Antonio de la villa (Jose)",
+                "Paula (Paula)"
+            ]
+        },
+        {
             "id": 164,
             "fecha_hora": "2026-12-18 13:57:48",
             "telefono": "+34611276171",
@@ -3200,7 +3218,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
