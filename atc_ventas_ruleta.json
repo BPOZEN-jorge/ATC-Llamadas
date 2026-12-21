@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 166,
+            "fecha_hora": "2026-12-21 10:53:55",
+            "telefono": "+34670026325",
+            "agente_atc": "Valentina Cortes",
+            "agente_ventas_real": "Yarnedis Cecilia Urrutia Pérez",
+            "agente_ventas_alias": "Cecilia López",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Cecilia López (Jose)",
+                "Marcela (Paula)",
+                "Gustavo (Victor)",
+                "Antonio de la villa (Jose)",
+                "Paula (Paula)",
+                "Valeria Hernandez (Victor)"
+            ]
+        },
+        {
             "id": 165,
             "fecha_hora": "2026-12-21 06:44:52",
             "telefono": "649937929",
@@ -3218,7 +3236,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
