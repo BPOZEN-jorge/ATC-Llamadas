@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 173,
+            "fecha_hora": "2026-12-23 12:23:08",
+            "telefono": "+34622467403",
+            "agente_atc": "Valentina Cortes",
+            "agente_ventas_real": "Cristian David Acosta Montoya",
+            "agente_ventas_alias": "Manuel Vasquez",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Manuel Vasquez (Jose)",
+                "Marcos Garcia (Paula)",
+                "Gabriela (Victor)",
+                "Maria Antonia García (Jose)",
+                "Maria Cano (Paula)",
+                "Paola Romero (Victor)"
+            ]
+        },
+        {
             "id": 172,
             "fecha_hora": "2026-12-23 09:33:53",
             "telefono": "+34639320586",
@@ -3336,7 +3354,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
