@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 176,
+            "fecha_hora": "2026-12-28 10:47:08",
+            "telefono": "+34633236349",
+            "agente_atc": "Valentina Cortes",
+            "agente_ventas_real": "Angie Vanessa García",
+            "agente_ventas_alias": "Maria Antonia García",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Maria Antonia García (Jose)",
+                "Maria Cano (Paula)",
+                "Paola Romero (Victor)",
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Yesica López (Victor)"
+            ]
+        },
+        {
             "id": 175,
             "fecha_hora": "2026-12-28 10:20:15",
             "telefono": "613752324",
@@ -3390,7 +3408,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
