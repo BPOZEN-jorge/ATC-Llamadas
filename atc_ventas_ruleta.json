@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 177,
+            "fecha_hora": "2026-12-29 04:20:53",
+            "telefono": "+34665221752",
+            "agente_atc": "Valentina Cortes",
+            "agente_ventas_real": "Iris Sabiana Cano Cano",
+            "agente_ventas_alias": "Maria Cano",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Maria Cano (Paula)",
+                "Paola Romero (Victor)",
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Yesica López (Victor)",
+                "Juan Esteban (Jose)"
+            ]
+        },
+        {
             "id": 176,
             "fecha_hora": "2026-12-28 10:47:08",
             "telefono": "+34633236349",
@@ -3408,7 +3426,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
