@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 178,
+            "fecha_hora": "2026-12-29 05:22:47",
+            "telefono": "643345086",
+            "agente_atc": "Britney Valentina Niño Fuentes",
+            "agente_ventas_real": "Libia Paola Romero Cantillo",
+            "agente_ventas_alias": "Paola Romero",
+            "coordinador": "Victor",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Paola Romero (Victor)",
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Yesica López (Victor)",
+                "Juan Esteban (Jose)",
+                "Alisson (Paula)"
+            ]
+        },
+        {
             "id": 177,
             "fecha_hora": "2026-12-29 04:20:53",
             "telefono": "+34665221752",
@@ -3426,7 +3444,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 2,
+    "puntero_coordinador": 0,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
