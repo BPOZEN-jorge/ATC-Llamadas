@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 181,
+            "fecha_hora": "2026-12-30 12:51:17",
+            "telefono": "689002512",
+            "agente_atc": "Mateo Restrepo",
+            "agente_ventas_real": "Andrea Mileidy londoño Bedoya",
+            "agente_ventas_alias": "Andrea Valverde",
+            "coordinador": "Paula",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Andrea Valverde (Paula)",
+                "Yesica López (Victor)",
+                "Juan Esteban (Jose)",
+                "Alisson (Paula)",
+                "Marilyn Carrero (Victor)",
+                "Julián Osorio (Jose)"
+            ]
+        },
+        {
             "id": 180,
             "fecha_hora": "2026-12-30 09:16:05",
             "telefono": "633833617",
@@ -3472,7 +3490,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 1,
+    "puntero_coordinador": 2,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
