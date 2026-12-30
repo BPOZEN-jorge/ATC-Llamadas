@@ -255,6 +255,24 @@
     ],
     "historial": [
         {
+            "id": 180,
+            "fecha_hora": "2026-12-30 09:16:05",
+            "telefono": "633833617",
+            "agente_atc": "Kevin Morelo",
+            "agente_ventas_real": "Carlos Alberto Herrera Cardeño",
+            "agente_ventas_alias": "Carlos Herrera / Alberto Fernandez",
+            "coordinador": "Jose",
+            "tipo": "Transferido (turno)",
+            "siguientes_snapshot": [
+                "Carlos Herrera / Alberto Fernandez (Jose)",
+                "Andrea Valverde (Paula)",
+                "Yesica López (Victor)",
+                "Juan Esteban (Jose)",
+                "Alisson (Paula)",
+                "Marilyn Carrero (Victor)"
+            ]
+        },
+        {
             "id": 179,
             "fecha_hora": "2026-12-30 06:16:49",
             "telefono": "643781829",
@@ -3454,7 +3472,7 @@
         }
     ],
     "reservas": {},
-    "puntero_coordinador": 0,
+    "puntero_coordinador": 1,
     "cambios_estado": [
         {
             "fecha_hora": "2026-11-05 04:01:37",
